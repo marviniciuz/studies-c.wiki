@@ -1,9 +1,19 @@
-Welcome to the studies-c wiki!
+# MATERIAIS DE APOIO QUE UTILIZEI NO DECORRER DOS ESTUDOS EM C
 
-# Materiais de apoio
+[Introdução à Linguagem C](https://www.inf.pucrs.br/~pinho/LaproI/IntroC/IntroC.htm)
 
-[C linguagem de programação](https://pt.wikipedia.org/wiki/C_(linguagem_de_programa%C3%A7%C3%A3o))
+[Resumo básico da linguagem C para lógica de programação](https://dev.to/nfo94/resumo-basico-da-linguagem-c-para-logica-de-programacao-23o4)
 
-[Lógica computacional]( https://pt.wikipedia.org/wiki/L%C3%B3gica_computacional)
+[Caracteres e String em C](http://wiki.foz.ifpr.edu.br/wiki/index.php/Caracteres_e_String_em_C)
 
-[ C: Completo e Total]( https://www.amazon.com.br/C-completo-total-Herbert-Schildt/dp/8534605955?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&psc=1&smid=A1ZZFT5FULY4LN)
+[Instruções if...else em C explicadas](https://www.freecodecamp.org/portuguese/news/instrucoes-if-else-em-c-explicadas/)
+
+[STRINGS](https://www.ic.unicamp.br/~norton/disciplinas/mc1022s2005/06_10.html)
+
+[Comandos de Repetição Laços ou Loops](https://sites.google.com/site/itabits/treinamento/introducao-a-programacao-em-c/comandos-de-repeticao)
+
+[Comparar Char em C]( https://www.delftstack.com/pt/howto/c/compare-char-in-c/)
+
+[Estrutura de decisão if em Linguagem C](http://linguagemc.com.br/estrutura-de-decisao-if-em-linguagem-c/)
+
+[C Completo Total](https://www.inf.ufpr.br/lesoliveira/download/c-completo-total.pdf)
