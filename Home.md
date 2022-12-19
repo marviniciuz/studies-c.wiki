@@ -17,3 +17,5 @@
 [Estrutura de decisão if em Linguagem C](http://linguagemc.com.br/estrutura-de-decisao-if-em-linguagem-c/)
 
 [C Completo Total](https://www.inf.ufpr.br/lesoliveira/download/c-completo-total.pdf)
+
+[Vetores](http://linguagemc.com.br/vetores/)
