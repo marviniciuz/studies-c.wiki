@@ -20,5 +20,7 @@
 
 [Vetores](http://linguagemc.com.br/vetores/)
 
-[Projeto de Algoritmos
-em C](https://www.ime.usp.br/~pf/algoritmos/index.html#C-language)
+[Projeto de Algoritmos em C](https://www.ime.usp.br/~pf/algoritmos/index.html#C-language)
+
+[O tipo char e cadeias de caracteres strings](https://www.ime.usp.br/~mms/mac1101s2013/aula19%20char%20e%20strings.pdf)
+
