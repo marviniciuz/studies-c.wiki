@@ -19,3 +19,6 @@
 [C Completo Total](https://www.inf.ufpr.br/lesoliveira/download/c-completo-total.pdf)
 
 [Vetores](http://linguagemc.com.br/vetores/)
+
+[Projeto de Algoritmos
+em C](https://www.ime.usp.br/~pf/algoritmos/index.html#C-language)
